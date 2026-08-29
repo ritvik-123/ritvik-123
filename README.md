@@ -59,7 +59,7 @@ The research and modeling work behind the *Real Time Quality Assessment in a Pro
 
 ---
 
-## GitHub Stats
+## Some Stats
 
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritvik-123&theme=default" />
