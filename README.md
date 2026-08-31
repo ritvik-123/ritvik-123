@@ -9,7 +9,8 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 ✉️ ritvik.mahapatra@yahoo.com &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/ritvik-mahapatra/">LinkedIn</a> &nbsp;|&nbsp;
 <a href="https://scholar.google.com/citations?user=fK8bCtAAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
-<a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a>
+<a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a> &nbsp;|&nbsp;
+<a href="https://ritvik-123.github.io/New-Portfolio/">My Portfolio</a>
 </p>
 
 ---
@@ -50,12 +51,18 @@ The research and modeling work behind the *Real Time Quality Assessment in a Pro
 ## Technical Skills
 
 **Languages:** C, C++, C#, Python, Java, SQL
+
 **ML / DL:** PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face Transformers, Sentence-Transformers, MediaPipe, OpenCV, NumPy
+
 **Backend & Deployment:** FastAPI, Flask, Docker, Groq API
-**Cloud & MLOps:** Google Cloud Platform (Cloud Run, Cloud Build, Firestore, Cloud Storage, Cloud Scheduler), AWS, Azure, CI/CD
+
+**Cloud & MLOps:** Google Cloud Platform (Cloud Run, Cloud Build, Firestore, Cloud Storage, Cloud Scheduler), AWS, Azure, CI/CD, GitHub Actions
+
 **Data & Databases:** MySQL, MongoDB, PySpark, Hive, Hadoop HDFS
+
 **Concepts:** Machine Learning, Deep Learning, NLP, Computer Vision, Vision Transformers, Generative AI, LLMs
-**Other:** Unity, XR Interaction Toolkit, OpenXR, Git, MATLAB
+
+**Other:** Unity, XR Interaction Toolkit, OpenXR, Git, MATLAB, Next.js, TypeScript, Tailwind CSS
 
 ---
 
