@@ -10,7 +10,7 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 <a href="https://ritvik-123.github.io/New-Portfolio/">My Portfolio</a> &nbsp;|&nbsp;
 <a href="https://www.linkedin.com/in/ritvik-mahapatra/">LinkedIn</a> &nbsp;|&nbsp;
 <a href="https://scholar.google.com/citations?user=fK8bCtAAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
-<a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a> &nbsp;|&nbsp;
+<a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a>
 </p>
 
 ---
