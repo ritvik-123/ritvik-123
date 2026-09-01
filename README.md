@@ -7,10 +7,10 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 <p align="center">
 📍 Fresno, CA &nbsp;|&nbsp;
 ✉️ ritvik.mahapatra@yahoo.com &nbsp;|&nbsp;
+<a href="https://ritvik-123.github.io/New-Portfolio/">My Portfolio</a>
 <a href="https://www.linkedin.com/in/ritvik-mahapatra/">LinkedIn</a> &nbsp;|&nbsp;
 <a href="https://scholar.google.com/citations?user=fK8bCtAAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
 <a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a> &nbsp;|&nbsp;
-<a href="https://ritvik-123.github.io/New-Portfolio/">My Portfolio</a>
 </p>
 
 ---
@@ -19,7 +19,7 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 
 I'm a Master's student in Computer Science at **California State University, Fresno** (GPA 3.87/4.00), where I also work as a Teaching Associate leading lab sessions in Computer Architecture, Data Structures, and C++. Before that, I completed a B.Tech in Mechatronics Engineering at **Manipal University, Jaipur** (GPA 3.52/4.00, Dean's List x7).
 
-My work sits at the intersection of computer vision, NLP, and deployment engineering, applying pose estimation and deep learning to real-time video analysis, and building classification pipelines that go from research notebook to a live, self-improving cloud service.
+My work sits at the intersection of computer vision, NLP, and deployment engineering, applying pose estimation and deep learning to real-time video analysis and building classification pipelines that go from a research notebook to a live, self-improving cloud service.
 
 ### Publications
 
