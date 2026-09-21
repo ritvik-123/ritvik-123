@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ritvik 👋</h1>
+<h1 align="center">Hello there, I'm Ritvik</h1>
 
 <p align="center">
 AI Engineer building end-to-end ML systems, from real-time computer vision to NLP classification pipelines, with Python, PyTorch, TensorFlow, and scikit-learn, deployed to production on GCP with FastAPI and Docker.
@@ -7,10 +7,10 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 <p align="center">
 📍 Fresno, CA &nbsp;|&nbsp;
 ✉️ ritvik.mahapatra@yahoo.com &nbsp;|&nbsp;
-<a href="https://ritvik-123.github.io/New-Portfolio/">My Portfolio</a> &nbsp;|&nbsp;
-<a href="https://www.linkedin.com/in/ritvik-mahapatra/">LinkedIn</a> &nbsp;|&nbsp;
-<a href="https://scholar.google.com/citations?user=fK8bCtAAAAAJ&hl=en">Google Scholar</a> &nbsp;|&nbsp;
-<a href="https://leetcode.com/u/ritvikmahapatra4/">LeetCode</a>
+<a href="https://ritvik-123.github.io/New-Portfolio/" target="_blank">My Portfolio</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/ritvik-mahapatra/" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
+<a href="https://scholar.google.com/citations?user=fK8bCtAAAAAJ&hl=en" target="_blank">Google Scholar</a> &nbsp;|&nbsp;
+<a href="https://leetcode.com/u/ritvikmahapatra4/" target="_blank">LeetCode</a>
 </p>
 
 ---
@@ -66,16 +66,32 @@ The research and modeling work behind the *Real Time Quality Assessment in a Pro
 
 ---
 
-## Some Stats
+## GitHub Stats
 
+<p align="center">
+  <a href="https://github.com/ritvik-123">
+    <img width="520" src="https://ghstats.dev/api/card?username=ritvik-123&theme=tokyonight&hide_border=true" alt="Ritvik's GitHub statistics" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/ritvik-123">
+    <img width="360" src="https://ghstats.dev/api/langs?username=ritvik-123&theme=tokyonight&layout=compact&hide_border=true" alt="Ritvik's most used languages" />
+  </a>
+</p>
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritvik-123&theme=default" />
 </p>
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritvik-123&theme=default" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ritvik-123&theme=default" />
+</p>
+<p align="center">
+  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=commits&color=0ea5e9&style=for-the-badge" alt="Commits" />
+  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=contributions&color=8b5cf6&style=for-the-badge" alt="Contributions" />
+  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=prs&color=f97316&style=for-the-badge" alt="Pull requests" />
+  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=issues&color=22c55e&style=for-the-badge" alt="Issues" />
+  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=followers&color=ec4899&style=for-the-badge" alt="Followers" />
 </p>
 
 ---
 
-<p align="center"><i>Open to collaborations in applied ML, computer vision, and NLP — feel free to reach out!</i></p>
+<p align="center"><i>Open to collaborations in applied ML, computer vision, and NLP. Feel free to reach out!</i></p>
