@@ -46,7 +46,7 @@ A 4-class oppression-type classifier (sentence embeddings + SVD + logistic regre
 ### 🕶️ [Unity-Based-VR-Environment](https://github.com/ritvik-123/Unity-Based-VR-Environment) : VR Object Manipulation Environment
 A shared Unity/XR testbed built for a Human-Computer Interaction course — persistent XR rig, event-driven feedback, and a modular object-manipulation framework supporting 6 different HCI interaction features. Built with a modular additive-scene architecture to keep environment and interaction logic separate, and validated through user testing with 10+ participants.
 
-### ⚙️ [298-Major-Project](https://github.com/ritvik-123/298-Major-Project) : ML in Manufacturing (Quality Assessment)
+### ⚙️ [Major-Project-ML-in-Manufacturing](https://github.com/ritvik-123/Major-Project-ML-in-Manufacturing) : ML in Manufacturing (Quality Assessment)
 The research and modeling work behind the *Real Time Quality Assessment in a Production Line* paper (MoSICom 2023) — failure-type prediction, product segmentation, and quality-assurance classification for a manufacturing line, later deployed as a full application in LiftFormVision's pipeline architecture.
 
 ---
