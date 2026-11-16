@@ -34,6 +34,9 @@ Full list with DOIs and citations on [Google Scholar](https://scholar.google.com
 
 ## Featured Projects
 
+### 📚 [RAG Winner Notes](https://github.com/ritvik-123/rag-winner-notes-mcp) : Multi-Tenant RAG Knowledge Base with MCP Integration
+A personal knowledge-base assistant that answers questions grounded in a user's own uploaded notes, built from scratch through the full RAG stack (chunking, `sentence-transformers` embedding, cosine-similarity retrieval, and Groq-hosted LLM generation via LangChain) and hardened into a **multi-tenant, Firebase-authenticated service** with per-user Firestore/Cloud Storage isolation and PDF support. Ships both a web dashboard and an MCP server exposing an `ask_notes` tool for direct use from Claude Code or Claude Desktop. Deployed on Google Cloud Run — [live dashboard](https://rag-notes-web-nqni5adpca-uc.a.run.app).
+
 ### 🏋️ [LiftFormVision](https://github.com/ritvik-123/LiftFormVision) : AI-Powered Exercise Form Analysis
 Real-time computer-vision system for form-checking across squat and overhead press, with a dedicated isolated inference pipeline per exercise. The squat depth-error detector reaches **0.846 F1** on Fitness-AQA; overhead press uses a temporal-CNN knee-error classifier. Deployed locally via Flask, supporting both video upload and live-camera capture.
 
@@ -54,7 +57,7 @@ The research and modeling work behind the *Real Time Quality Assessment in a Pro
 
 **ML / DL:** PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face Transformers, Sentence-Transformers, MediaPipe, OpenCV, NumPy
 
-**Backend & Deployment:** FastAPI, Flask, Docker, Groq API
+**Backend & Deployment:** FastAPI, Flask, Docker, Groq API, LangChain, MCP (Model Context Protocol), Firebase Auth
 
 **Cloud & MLOps:** Google Cloud Platform (Cloud Run, Cloud Build, Firestore, Cloud Storage, Cloud Scheduler), AWS, Azure, CI/CD, GitHub Actions
 
