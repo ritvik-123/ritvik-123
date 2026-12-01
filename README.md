@@ -72,28 +72,12 @@ The research and modeling work behind the *Real Time Quality Assessment in a Pro
 ## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/ritvik-123">
-    <img width="520" src="https://ghstats.dev/api/card?username=ritvik-123&theme=tokyonight&hide_border=true" alt="Ritvik's GitHub statistics" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/ritvik-123">
-    <img width="360" src="https://ghstats.dev/api/langs?username=ritvik-123&theme=tokyonight&layout=compact&hide_border=true" alt="Ritvik's most used languages" />
-  </a>
-</p>
-<p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ritvik-123&theme=default" />
 </p>
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ritvik-123&theme=default" />
 </p>
-<p align="center">
-  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=commits&color=0ea5e9&style=for-the-badge" alt="Commits" />
-  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=contributions&color=8b5cf6&style=for-the-badge" alt="Contributions" />
-  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=prs&color=f97316&style=for-the-badge" alt="Pull requests" />
-  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=issues&color=22c55e&style=for-the-badge" alt="Issues" />
-  <img src="https://ghstats.dev/api/mini?username=ritvik-123&metric=followers&color=ec4899&style=for-the-badge" alt="Followers" />
-</p>
+
 
 ---
 
