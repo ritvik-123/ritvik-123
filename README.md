@@ -23,7 +23,7 @@ My work sits at the intersection of computer vision, NLP, and deployment enginee
 
 ### Publications
 
-- **IMVS: Interactive Medical Volume Segmentation with Test-Time Adaptation — A New Method for Annotating Radiology Datasets.** R. Mahapatra, A. S. Reen, K. Borkar. *MICCAI HAIC Workshop, 2026 (accepted, pending publication).*
+- **IMVS: Interactive Medical Volume Segmentation with Test-Time Adaptation — A New Method for Annotating Radiology Datasets.** R. Mahapatra, A. S. Reen, K. Borkar. *MICCAI HAIC Workshop, 2026.*
 - **Brief Review of Deep Learning Techniques Employed in Face Mask Classification.** S. Rahul, R. Mahapatra, K. Gaurav. *AIMLA, 2024.*
 - **Real Time Quality Assessment in a Production Line: Machine Learning Approach.** R. Mahapatra, K. Gaurav. *MoSICom, 2023.*
 - **Comparative Analysis of Face Mask Detection Models Using Deep Learning Techniques.** R. Mahapatra, K. Gaurav. *ICCCNT, 2023.*
