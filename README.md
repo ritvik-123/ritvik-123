@@ -17,9 +17,11 @@ AI Engineer building end-to-end ML systems, from real-time computer vision to NL
 
 ## About Me
 
-I'm a Master's student in Computer Science at **California State University, Fresno** (GPA 3.87/4.00), where I also work as a Teaching Associate leading lab sessions in Computer Architecture, Data Structures, and C++. Before that, I completed a B.Tech in Mechatronics Engineering at **Manipal University, Jaipur** (GPA 3.52/4.00, Dean's List x7).
+I'm a Computer Vision Engineer at the **Fresno State Transportation Institute (FSTI)**, working on real-time video intelligence and AI-powered perception systems to improve public transportation safety and passenger monitoring.
 
-My work sits at the intersection of computer vision, NLP, and deployment engineering, applying pose estimation and deep learning to real-time video analysis and building classification pipelines that go from a research notebook to a live, self-improving cloud service.
+I hold a Master's degree in Computer Science from **California State University, Fresno** (GPA 3.87/4.00), where I also worked as a Teaching Associate, leading lab sessions in Computer Architecture, Data Structures, and C++. Prior to that, I earned a B.Tech in Mechatronics Engineering from **Manipal University, Jaipur** (GPA 3.52/4.00, Dean's List ×7).
+
+My work sits at the intersection of computer vision, deep learning, NLP, and deployment engineering. I'm particularly interested in real-time video understanding, human activity recognition, multimodal AI, and building end-to-end machine learning systems that bridge the gap between research and real-world deployment.
 
 ### Publications
 
