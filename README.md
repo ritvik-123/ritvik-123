@@ -1,7 +1,7 @@
 <h1 align="center">Hello there, I'm Ritvik</h1>
 
 <p align="center">
-AI Engineer building end-to-end ML systems, from real-time computer vision to NLP classification pipelines, with Python, PyTorch, TensorFlow, and scikit-learn, deployed to production on GCP with FastAPI and Docker.
+AI and Computer Vision Engineer at the Fresno State Transportation Institute (FSTI), building real-time video intelligence, AI-powered perception systems, and end-to-end ML pipelines. Experienced in computer vision, deep learning, and NLP using Python, PyTorch, TensorFlow, and scikit-learn, with production deployment on GCP using FastAPI and Docker.
 </p>
 
 <p align="center">
